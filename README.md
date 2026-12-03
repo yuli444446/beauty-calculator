@@ -1,0 +1,2 @@
+# beauty-calculator
+Бьюти-математика
